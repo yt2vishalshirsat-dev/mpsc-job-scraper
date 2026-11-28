@@ -6,12 +6,12 @@
         "category": "result",
         "last_date": "17/12/2026",
         "qualification": [
-            "Diploma",
-            "12th Pass",
+            "Graduate",
             "ITI",
             "AFCAT / Defense",
-            "10th Pass",
-            "Graduate"
+            "12th Pass",
+            "Diploma",
+            "10th Pass"
         ]
     },
     {
@@ -21,14 +21,14 @@
         "category": "advertisement",
         "last_date": "17 डिसेंबर 2026 (11:55 PM)परीक",
         "qualification": [
+            "Graduate",
             "LLB / Law",
-            "Diploma",
+            "B.Tech / B.E",
+            "ITI",
             "Post Graduate",
             "12th Pass",
-            "ITI",
-            "10th Pass",
-            "B.Tech / B.E",
-            "Graduate"
+            "Diploma",
+            "10th Pass"
         ]
     },
     {
@@ -38,11 +38,11 @@
         "category": "advertisement",
         "last_date": "27 नोव्हेंबर 2026  29 नोव्हेंब",
         "qualification": [
-            "Diploma",
-            "Nursing",
-            "10th Pass",
+            "Graduate",
             "B.Tech / B.E",
-            "Graduate"
+            "Nursing",
+            "Diploma",
+            "10th Pass"
         ]
     },
     {
@@ -63,12 +63,12 @@
         "category": "advertisement",
         "last_date": "11 डिसेंबर 2026परीक्षा: डिसेंब",
         "qualification": [
+            "M.Tech / M.E",
             "LLB / Law",
-            "Diploma",
-            "CA / CS",
-            "Post Graduate",
             "B.Tech / B.E",
-            "M.Tech / M.E"
+            "Post Graduate",
+            "CA / CS",
+            "Diploma"
         ]
     },
     {
@@ -78,13 +78,13 @@
         "category": "advertisement",
         "last_date": "02 डिसेंबर 2026",
         "qualification": [
-            "Diploma",
+            "Graduate",
+            "B.Tech / B.E",
+            "Pharmacy",
+            "Nursing",
             "Post Graduate",
             "12th Pass",
-            "Nursing",
-            "Pharmacy",
-            "B.Tech / B.E",
-            "Graduate"
+            "Diploma"
         ]
     },
     {
@@ -94,13 +94,13 @@
         "category": "advertisement",
         "last_date": "22 नोव्हेंबर 2026 29 नोव्हेंबर",
         "qualification": [
-            "Diploma",
+            "B.Ed / D.Ed",
+            "Graduate",
+            "B.Tech / B.E",
             "Post Graduate",
             "12th Pass",
-            "B.Ed / D.Ed",
-            "10th Pass",
-            "B.Tech / B.E",
-            "Graduate"
+            "Diploma",
+            "10th Pass"
         ]
     },
     {
@@ -110,11 +110,11 @@
         "category": "hall_ticket",
         "last_date": "30 नोव्हेंबर 2026",
         "qualification": [
-            "AFCAT / Defense",
             "B.Ed / D.Ed",
-            "10th Pass",
+            "Graduate",
             "B.Tech / B.E",
-            "Graduate"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -179,13 +179,13 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
+            "B.Ed / D.Ed",
+            "Graduate",
             "AFCAT / Defense",
-            "CA / CS",
             "Post Graduate",
             "12th Pass",
-            "B.Ed / D.Ed",
-            "10th Pass",
-            "Graduate"
+            "CA / CS",
+            "10th Pass"
         ]
     },
     {
@@ -250,9 +250,9 @@
         "category": "result",
         "last_date": "12 सप्टेंबर 2026",
         "qualification": [
+            "Nursing",
             "AFCAT / Defense",
-            "10th Pass",
-            "Nursing"
+            "10th Pass"
         ]
     },
     {
