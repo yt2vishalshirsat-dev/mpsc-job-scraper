@@ -7,11 +7,11 @@
         "last_date": "18/12/2026",
         "qualification": [
             "12th Pass",
-            "AFCAT / Defense",
             "Diploma",
+            "10th Pass",
             "Graduate",
             "ITI",
-            "10th Pass"
+            "AFCAT / Defense"
         ]
     },
     {
@@ -22,8 +22,8 @@
         "last_date": "19 डिसेंबर 2026 (05:00 PM)महत्",
         "qualification": [
             "Diploma",
-            "B.Tech / B.E",
-            "10th Pass"
+            "10th Pass",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -34,13 +34,13 @@
         "last_date": "17 डिसेंबर 2026 (11:55 PM)परीक",
         "qualification": [
             "12th Pass",
-            "LLB / Law",
-            "Post Graduate",
             "Diploma",
+            "LLB / Law",
+            "10th Pass",
             "Graduate",
             "ITI",
-            "B.Tech / B.E",
-            "10th Pass"
+            "Post Graduate",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -51,10 +51,10 @@
         "last_date": "27 नोव्हेंबर 2026  29 नोव्हेंब",
         "qualification": [
             "Diploma",
+            "10th Pass",
             "Graduate",
             "Nursing",
-            "B.Tech / B.E",
-            "10th Pass"
+            "B.Tech / B.E"
         ]
     },
     {
@@ -64,8 +64,8 @@
         "category": "advertisement",
         "last_date": "27 नोव्हेंबर 2026  29 नोव्हेंब",
         "qualification": [
-            "Graduate",
-            "B.Tech / B.E"
+            "B.Tech / B.E",
+            "Graduate"
         ]
     },
     {
@@ -75,12 +75,12 @@
         "category": "advertisement",
         "last_date": "11 डिसेंबर 2026परीक्षा: डिसेंब",
         "qualification": [
+            "Diploma",
             "LLB / Law",
             "M.Tech / M.E",
-            "Diploma",
             "CA / CS",
-            "B.Tech / B.E",
-            "Post Graduate"
+            "Post Graduate",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -91,12 +91,12 @@
         "last_date": "22 नोव्हेंबर 2026 29 नोव्हेंबर",
         "qualification": [
             "12th Pass",
-            "Post Graduate",
             "Diploma",
-            "Graduate",
             "B.Ed / D.Ed",
-            "B.Tech / B.E",
-            "10th Pass"
+            "10th Pass",
+            "Graduate",
+            "Post Graduate",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -106,11 +106,11 @@
         "category": "hall_ticket",
         "last_date": "30 नोव्हेंबर 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "Graduate",
             "B.Ed / D.Ed",
-            "B.Tech / B.E",
-            "10th Pass"
+            "10th Pass",
+            "Graduate",
+            "AFCAT / Defense",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -120,8 +120,8 @@
         "category": "hall_ticket",
         "last_date": "22 ऑक्टोबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -131,8 +131,8 @@
         "category": "hall_ticket",
         "last_date": "27 सप्टेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -142,8 +142,8 @@
         "category": "result",
         "last_date": "24 ऑगस्ट 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -153,8 +153,8 @@
         "category": "result",
         "last_date": "11 जुलै 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -164,8 +164,8 @@
         "category": "result",
         "last_date": "06 सप्टेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -176,12 +176,12 @@
         "last_date": "तपशील पहा",
         "qualification": [
             "12th Pass",
-            "AFCAT / Defense",
-            "Post Graduate",
-            "Graduate",
             "B.Ed / D.Ed",
+            "10th Pass",
+            "Graduate",
             "CA / CS",
-            "10th Pass"
+            "AFCAT / Defense",
+            "Post Graduate"
         ]
     },
     {
@@ -191,9 +191,9 @@
         "category": "hall_ticket",
         "last_date": "18 मार्च 2026",
         "qualification": [
+            "AFCAT / Defense",
             "12th Pass",
-            "10th Pass",
-            "AFCAT / Defense"
+            "10th Pass"
         ]
     },
     {
@@ -213,8 +213,8 @@
         "category": "result",
         "last_date": "22 ऑक्टोबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -224,8 +224,8 @@
         "category": "result",
         "last_date": "13 सप्टेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -235,8 +235,8 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -246,8 +246,8 @@
         "category": "result",
         "last_date": "12 सप्टेंबर 2026",
         "qualification": [
-            "10th Pass",
             "AFCAT / Defense",
+            "10th Pass",
             "Nursing"
         ]
     },
@@ -258,8 +258,8 @@
         "category": "result",
         "last_date": "30 जून 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -269,8 +269,8 @@
         "category": "result",
         "last_date": "08 ऑगस्ट 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     }
 ]
