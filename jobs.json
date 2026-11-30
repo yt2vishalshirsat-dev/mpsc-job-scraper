@@ -6,11 +6,11 @@
         "category": "result",
         "last_date": "18/12/2026",
         "qualification": [
-            "12th Pass",
             "Diploma",
-            "10th Pass",
             "Graduate",
+            "12th Pass",
             "ITI",
+            "10th Pass",
             "AFCAT / Defense"
         ]
     },
@@ -21,9 +21,9 @@
         "category": "advertisement",
         "last_date": "19 डिसेंबर 2026 (05:00 PM)महत्",
         "qualification": [
+            "B.Tech / B.E",
             "Diploma",
-            "10th Pass",
-            "B.Tech / B.E"
+            "10th Pass"
         ]
     },
     {
@@ -33,14 +33,14 @@
         "category": "advertisement",
         "last_date": "17 डिसेंबर 2026 (11:55 PM)परीक",
         "qualification": [
-            "12th Pass",
-            "Diploma",
-            "LLB / Law",
-            "10th Pass",
-            "Graduate",
-            "ITI",
             "Post Graduate",
-            "B.Tech / B.E"
+            "Diploma",
+            "Graduate",
+            "12th Pass",
+            "ITI",
+            "B.Tech / B.E",
+            "LLB / Law",
+            "10th Pass"
         ]
     },
     {
@@ -51,10 +51,10 @@
         "last_date": "27 नोव्हेंबर 2026  29 नोव्हेंब",
         "qualification": [
             "Diploma",
-            "10th Pass",
-            "Graduate",
             "Nursing",
-            "B.Tech / B.E"
+            "Graduate",
+            "B.Tech / B.E",
+            "10th Pass"
         ]
     },
     {
@@ -64,8 +64,8 @@
         "category": "advertisement",
         "last_date": "27 नोव्हेंबर 2026  29 नोव्हेंब",
         "qualification": [
-            "B.Tech / B.E",
-            "Graduate"
+            "Graduate",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -75,12 +75,12 @@
         "category": "advertisement",
         "last_date": "11 डिसेंबर 2026परीक्षा: डिसेंब",
         "qualification": [
-            "Diploma",
-            "LLB / Law",
-            "M.Tech / M.E",
-            "CA / CS",
             "Post Graduate",
-            "B.Tech / B.E"
+            "Diploma",
+            "CA / CS",
+            "M.Tech / M.E",
+            "B.Tech / B.E",
+            "LLB / Law"
         ]
     },
     {
@@ -90,13 +90,13 @@
         "category": "advertisement",
         "last_date": "22 नोव्हेंबर 2026 29 नोव्हेंबर",
         "qualification": [
-            "12th Pass",
+            "Post Graduate",
             "Diploma",
             "B.Ed / D.Ed",
-            "10th Pass",
             "Graduate",
-            "Post Graduate",
-            "B.Tech / B.E"
+            "12th Pass",
+            "B.Tech / B.E",
+            "10th Pass"
         ]
     },
     {
@@ -107,10 +107,10 @@
         "last_date": "30 नोव्हेंबर 2026",
         "qualification": [
             "B.Ed / D.Ed",
-            "10th Pass",
             "Graduate",
-            "AFCAT / Defense",
-            "B.Tech / B.E"
+            "B.Tech / B.E",
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -175,13 +175,13 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "12th Pass",
-            "B.Ed / D.Ed",
-            "10th Pass",
-            "Graduate",
+            "Post Graduate",
             "CA / CS",
-            "AFCAT / Defense",
-            "Post Graduate"
+            "B.Ed / D.Ed",
+            "Graduate",
+            "12th Pass",
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -246,9 +246,9 @@
         "category": "result",
         "last_date": "12 सप्टेंबर 2026",
         "qualification": [
+            "Nursing",
             "AFCAT / Defense",
-            "10th Pass",
-            "Nursing"
+            "10th Pass"
         ]
     },
     {
