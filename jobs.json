@@ -6,12 +6,12 @@
         "category": "result",
         "last_date": "08/01/2027",
         "qualification": [
+            "ITI",
+            "12th Pass",
+            "Graduate",
             "AFCAT / Defense",
             "10th Pass",
-            "ITI",
-            "Diploma",
-            "12th Pass",
-            "Graduate"
+            "Diploma"
         ]
     },
     {
@@ -32,10 +32,10 @@
         "category": "advertisement",
         "last_date": "08 जानेवारी 2027परीक्षा: 21 फे",
         "qualification": [
-            "B.Tech / B.E",
-            "Diploma",
+            "Graduate",
             "Post Graduate",
-            "Graduate"
+            "Diploma",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -45,9 +45,9 @@
         "category": "advertisement",
         "last_date": "24 डिसेंबर 2026 (06:00 PM)परीक",
         "qualification": [
-            "B.Tech / B.E",
+            "Graduate",
             "Post Graduate",
-            "Graduate"
+            "B.Tech / B.E"
         ]
     },
     {
@@ -57,10 +57,10 @@
         "category": "advertisement",
         "last_date": "05 डिसेंबर 2026 12 डिसेंबर 202",
         "qualification": [
-            "B.Tech / B.E",
+            "Graduate",
             "Diploma",
             "12th Pass",
-            "Graduate"
+            "B.Tech / B.E"
         ]
     },
     {
@@ -70,9 +70,9 @@
         "category": "advertisement",
         "last_date": "22 डिसेंबर 2027 (06:00 PM)लेखी",
         "qualification": [
-            "B.Tech / B.E",
             "AFCAT / Defense",
-            "12th Pass"
+            "12th Pass",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -82,8 +82,8 @@
         "category": "advertisement",
         "last_date": "24 नोव्हेंबर 2026  07 डिसेंबर ",
         "qualification": [
-            "B.Tech / B.E",
-            "Graduate"
+            "Graduate",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -103,10 +103,10 @@
         "category": "advertisement",
         "last_date": "22 डिसेंबर 2026 (06:00 PM)लेखी",
         "qualification": [
-            "B.Tech / B.E",
+            "Graduate",
             "AFCAT / Defense",
             "10th Pass",
-            "Graduate"
+            "B.Tech / B.E"
         ]
     },
     {
@@ -116,11 +116,11 @@
         "category": "hall_ticket",
         "last_date": "10 डिसेंबर 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "B.Tech / B.E",
-            "10th Pass",
             "B.Ed / D.Ed",
-            "Graduate"
+            "B.Tech / B.E",
+            "Graduate",
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -130,9 +130,9 @@
         "category": "hall_ticket",
         "last_date": "31 डिसेंबर 2026",
         "qualification": [
+            "Graduate",
             "AFCAT / Defense",
-            "10th Pass",
-            "Graduate"
+            "10th Pass"
         ]
     },
     {
@@ -186,13 +186,13 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "CA / CS",
-            "AFCAT / Defense",
-            "10th Pass",
-            "Post Graduate",
             "B.Ed / D.Ed",
             "12th Pass",
-            "Graduate"
+            "CA / CS",
+            "Graduate",
+            "AFCAT / Defense",
+            "10th Pass",
+            "Post Graduate"
         ]
     },
     {
@@ -203,8 +203,8 @@
         "last_date": "18 मार्च 2026",
         "qualification": [
             "AFCAT / Defense",
-            "12th Pass",
-            "10th Pass"
+            "10th Pass",
+            "12th Pass"
         ]
     },
     {
@@ -257,9 +257,9 @@
         "category": "result",
         "last_date": "12 सप्टेंबर 2026",
         "qualification": [
-            "AFCAT / Defense",
+            "Nursing",
             "10th Pass",
-            "Nursing"
+            "AFCAT / Defense"
         ]
     },
     {
