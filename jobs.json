@@ -4,14 +4,25 @@
         "source_url": "https://majhinaukri.in/current-recruitment/",
         "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2025/05/icon_current-recruitment.png",
         "category": "result",
-        "last_date": "28/12/2026",
+        "last_date": "01/02/2027",
         "qualification": [
-            "AFCAT / Defense",
             "Diploma",
-            "10th Pass",
             "ITI",
-            "12th Pass",
-            "Graduate"
+            "10th Pass",
+            "AFCAT / Defense",
+            "Graduate",
+            "12th Pass"
+        ]
+    },
+    {
+        "title": "ESIC IMO Bharti 2026: कर्मचारी राज्य विमा महामंडळात IMO पदाच्या 871 जागांसाठी भरती",
+        "source_url": "https://majhinaukri.in/esic-imo-bharti/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/esic-imo-bharti-majhinaukri.webp",
+        "category": "advertisement",
+        "last_date": "01 ऑगस्ट 2025",
+        "qualification": [
+            "MBBS",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -32,10 +43,10 @@
         "category": "advertisement",
         "last_date": "28 डिसेंबर 2026परीक्षा: नमूद न",
         "qualification": [
-            "CA / CS",
             "LLB / Law",
             "B.Tech / B.E",
-            "Graduate"
+            "Graduate",
+            "CA / CS"
         ]
     },
     {
@@ -45,20 +56,9 @@
         "category": "advertisement",
         "last_date": "19 डिसेंबर 2026  21 डिसेंबर 20",
         "qualification": [
-            "10th Pass",
             "Diploma",
-            "B.Tech / B.E"
-        ]
-    },
-    {
-        "title": "Bombay High Court Hall Ticket: मुंबई उच्च न्यायालय-लघुलेखक (स्टेनोग्राफर) भरती परीक्षा प्रवेशपत्र",
-        "source_url": "https://majhinaukri.in/hall-ticket/bombay-high-court-hall-ticket/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/bombay-high-court-hall-ticket-majhinaukri.webp",
-        "category": "hall_ticket",
-        "last_date": "09 डिसेंबर 2026",
-        "qualification": [
             "10th Pass",
-            "AFCAT / Defense"
+            "B.Tech / B.E"
         ]
     },
     {
@@ -70,18 +70,6 @@
         "qualification": [
             "Post Graduate",
             "Diploma",
-            "Graduate",
-            "B.Tech / B.E"
-        ]
-    },
-    {
-        "title": "RBI Grade A Officer Bharti 2026: भारतीय रिझर्व्ह बँकेत 40 जागांसाठी भरती",
-        "source_url": "https://majhinaukri.in/rbi-grade-a-officer-bharti/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/rbi-grade-a-officer-bharti-majhinaukri.webp",
-        "category": "advertisement",
-        "last_date": "24 डिसेंबर 2026 (06:00 PM)परीक",
-        "qualification": [
-            "Post Graduate",
             "B.Tech / B.E",
             "Graduate"
         ]
@@ -103,11 +91,11 @@
         "category": "advertisement",
         "last_date": "11 डिसेंबर 2026परीक्षा: डिसेंब",
         "qualification": [
-            "Post Graduate",
-            "B.Tech / B.E",
-            "LLB / Law",
             "Diploma",
+            "B.Tech / B.E",
             "CA / CS",
+            "Post Graduate",
+            "LLB / Law",
             "M.Tech / M.E"
         ]
     },
@@ -118,9 +106,9 @@
         "category": "advertisement",
         "last_date": "22 डिसेंबर 2027 (06:00 PM)लेखी",
         "qualification": [
-            "12th Pass",
+            "B.Tech / B.E",
             "AFCAT / Defense",
-            "B.Tech / B.E"
+            "12th Pass"
         ]
     },
     {
@@ -132,8 +120,8 @@
         "qualification": [
             "10th Pass",
             "B.Tech / B.E",
-            "Graduate",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "Graduate"
         ]
     },
     {
@@ -143,9 +131,20 @@
         "category": "hall_ticket",
         "last_date": "21 डिसेंबर 2026",
         "qualification": [
+            "10th Pass",
             "B.Tech / B.E",
-            "B.Ed / D.Ed",
+            "AFCAT / Defense",
             "Graduate",
+            "B.Ed / D.Ed"
+        ]
+    },
+    {
+        "title": "Bombay High Court Hall Ticket: मुंबई उच्च न्यायालय-लघुलेखक (स्टेनोग्राफर) भरती परीक्षा प्रवेशपत्र",
+        "source_url": "https://majhinaukri.in/hall-ticket/bombay-high-court-hall-ticket/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/bombay-high-court-hall-ticket-majhinaukri.webp",
+        "category": "hall_ticket",
+        "last_date": "09 डिसेंबर 2026",
+        "qualification": [
             "10th Pass",
             "AFCAT / Defense"
         ]
@@ -158,8 +157,8 @@
         "last_date": "31 डिसेंबर 2026",
         "qualification": [
             "10th Pass",
-            "Graduate",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "Graduate"
         ]
     },
     {
@@ -202,13 +201,13 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "Post Graduate",
-            "AFCAT / Defense",
-            "B.Ed / D.Ed",
-            "CA / CS",
             "10th Pass",
+            "CA / CS",
+            "AFCAT / Defense",
+            "Graduate",
+            "Post Graduate",
             "12th Pass",
-            "Graduate"
+            "B.Ed / D.Ed"
         ]
     },
     {
@@ -219,8 +218,8 @@
         "last_date": "18 मार्च 2026",
         "qualification": [
             "10th Pass",
-            "12th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "12th Pass"
         ]
     },
     {
