@@ -4,14 +4,38 @@
         "source_url": "https://majhinaukri.in/current-recruitment/",
         "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2025/05/icon_current-recruitment.png",
         "category": "result",
-        "last_date": "21/12/2026",
+        "last_date": "28/12/2026",
         "qualification": [
             "AFCAT / Defense",
             "Diploma",
-            "12th Pass",
-            "Graduate",
+            "10th Pass",
             "ITI",
-            "10th Pass"
+            "12th Pass",
+            "Graduate"
+        ]
+    },
+    {
+        "title": "UGC NET Hall Ticket: राष्ट्रीय चाचणी संस्थेमार्फत राष्ट्रीय पात्रता चाचणी (नेट) परीक्षा- डिसेंबर 2026 प्रवेशपत्र",
+        "source_url": "https://majhinaukri.in/hall-ticket/ugc-net-hall-ticket/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/ugc-net-hall-ticket-majhinaukri.webp",
+        "category": "hall_ticket",
+        "last_date": "21 डिसेंबर 2026",
+        "qualification": [
+            "10th Pass",
+            "AFCAT / Defense"
+        ]
+    },
+    {
+        "title": "Bank of Baroda Bharti 2026: बँक ऑफ बडोदा मध्ये 243 जागांसाठी भरती",
+        "source_url": "https://majhinaukri.in/bank-of-baroda-bharti/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/08/bank-of-baroda-bharti-majhinaukri.webp",
+        "category": "advertisement",
+        "last_date": "28 डिसेंबर 2026परीक्षा: नमूद न",
+        "qualification": [
+            "CA / CS",
+            "LLB / Law",
+            "B.Tech / B.E",
+            "Graduate"
         ]
     },
     {
@@ -21,9 +45,9 @@
         "category": "advertisement",
         "last_date": "19 डिसेंबर 2026  21 डिसेंबर 20",
         "qualification": [
-            "B.Tech / B.E",
             "10th Pass",
-            "Diploma"
+            "Diploma",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -33,8 +57,8 @@
         "category": "hall_ticket",
         "last_date": "09 डिसेंबर 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -45,9 +69,9 @@
         "last_date": "08 जानेवारी 2027परीक्षा: 21 फे",
         "qualification": [
             "Post Graduate",
-            "B.Tech / B.E",
+            "Diploma",
             "Graduate",
-            "Diploma"
+            "B.Tech / B.E"
         ]
     },
     {
@@ -58,21 +82,8 @@
         "last_date": "24 डिसेंबर 2026 (06:00 PM)परीक",
         "qualification": [
             "Post Graduate",
-            "Graduate",
-            "B.Tech / B.E"
-        ]
-    },
-    {
-        "title": "IOCL Apprentice Bharti 2026: इंडियन ऑइल मध्ये अप्रेंटिस पदाच्या 500 जागांसाठी भरती",
-        "source_url": "https://majhinaukri.in/iocl-apprentice-bharti/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/08/iocl-apprentice-bharti-majhinaukri.webp",
-        "category": "advertisement",
-        "last_date": "05 डिसेंबर 2026 12 डिसेंबर 202",
-        "qualification": [
-            "12th Pass",
-            "Graduate",
             "B.Tech / B.E",
-            "Diploma"
+            "Graduate"
         ]
     },
     {
@@ -92,33 +103,37 @@
         "category": "advertisement",
         "last_date": "11 डिसेंबर 2026परीक्षा: डिसेंब",
         "qualification": [
-            "CA / CS",
-            "Diploma",
             "Post Graduate",
             "B.Tech / B.E",
             "LLB / Law",
+            "Diploma",
+            "CA / CS",
             "M.Tech / M.E"
         ]
     },
     {
-        "title": "Bank of Baroda Bharti 2026: बँक ऑफ बडोदा मध्ये 837 जागांसाठी भरती",
-        "source_url": "https://majhinaukri.in/bank-of-baroda-bharti/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/08/bank-of-baroda-bharti-majhinaukri.webp",
+        "title": "UPSC NDA Bharti 2027: राष्ट्रीय संरक्षण व नौदल अकॅडमी परीक्षा (NDA & NA-I) 2027",
+        "source_url": "https://majhinaukri.in/upsc-nda-bharti/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/upsc-nda-bharti-majhinaukri.webp",
         "category": "advertisement",
-        "last_date": "24 नोव्हेंबर 2026  07 डिसेंबर ",
+        "last_date": "22 डिसेंबर 2027 (06:00 PM)लेखी",
         "qualification": [
-            "Graduate",
+            "12th Pass",
+            "AFCAT / Defense",
             "B.Tech / B.E"
         ]
     },
     {
-        "title": "NABARD Bharti 2026: राष्ट्रीय कृषी आणि ग्रामीण विकास बँकेत ‘प्रोजेक्ट असोसिएट’ पदांची भरती",
-        "source_url": "https://majhinaukri.in/nabard-bharti/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/11/nabard-bharti-majhinaukri.webp",
+        "title": "UPSC CDS Bharti 2027: UPSC मार्फत संयुक्त संरक्षण सेवा परीक्षा (CDS-I) 2027",
+        "source_url": "https://majhinaukri.in/upsc-cds-bharti/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/upsc-cds-bharti-majhinaukri.webp",
         "category": "advertisement",
-        "last_date": "07 डिसेंबर 2026परीक्षा: नंतर क",
+        "last_date": "22 डिसेंबर 2026 (06:00 PM)लेखी",
         "qualification": [
-            "B.Tech / B.E"
+            "10th Pass",
+            "B.Tech / B.E",
+            "Graduate",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -126,13 +141,13 @@
         "source_url": "https://majhinaukri.in/hall-ticket/",
         "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2016/09/Hall-Ticket.png",
         "category": "hall_ticket",
-        "last_date": "10 डिसेंबर 2026",
+        "last_date": "21 डिसेंबर 2026",
         "qualification": [
-            "AFCAT / Defense",
+            "B.Tech / B.E",
             "B.Ed / D.Ed",
             "Graduate",
-            "B.Tech / B.E",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -142,20 +157,9 @@
         "category": "hall_ticket",
         "last_date": "31 डिसेंबर 2026",
         "qualification": [
-            "AFCAT / Defense",
             "10th Pass",
-            "Graduate"
-        ]
-    },
-    {
-        "title": "IBPS RRB Hall Ticket: IBPS मार्फत ऑफिस असिस्टंट (मल्टीपर्पज) पूर्व परीक्षा प्रवेशपत्र (CRP RRBs XV)",
-        "source_url": "https://majhinaukri.in/hall-ticket/ibps-hall-ticket/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/08/ibps-hall-ticket-majhinaukri.webp",
-        "category": "hall_ticket",
-        "last_date": "13 डिसेंबर 2026",
-        "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "Graduate",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -165,8 +169,8 @@
         "category": "result",
         "last_date": "24 ऑगस्ट 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -176,8 +180,8 @@
         "category": "result",
         "last_date": "11 जुलै 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -187,8 +191,8 @@
         "category": "result",
         "last_date": "06 सप्टेंबर 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -198,13 +202,13 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "AFCAT / Defense",
-            "CA / CS",
             "Post Graduate",
+            "AFCAT / Defense",
             "B.Ed / D.Ed",
+            "CA / CS",
+            "10th Pass",
             "12th Pass",
-            "Graduate",
-            "10th Pass"
+            "Graduate"
         ]
     },
     {
@@ -214,9 +218,9 @@
         "category": "hall_ticket",
         "last_date": "18 मार्च 2026",
         "qualification": [
-            "AFCAT / Defense",
+            "10th Pass",
             "12th Pass",
-            "10th Pass"
+            "AFCAT / Defense"
         ]
     },
     {
@@ -236,8 +240,8 @@
         "category": "result",
         "last_date": "22 ऑक्टोबर 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -247,8 +251,8 @@
         "category": "result",
         "last_date": "13 सप्टेंबर 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -258,8 +262,8 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -269,9 +273,9 @@
         "category": "result",
         "last_date": "12 सप्टेंबर 2026",
         "qualification": [
-            "AFCAT / Defense",
+            "10th Pass",
             "Nursing",
-            "10th Pass"
+            "AFCAT / Defense"
         ]
     },
     {
@@ -281,8 +285,8 @@
         "category": "result",
         "last_date": "30 जून 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -292,8 +296,8 @@
         "category": "result",
         "last_date": "08 ऑगस्ट 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     }
 ]
