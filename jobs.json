@@ -4,14 +4,14 @@
         "source_url": "https://majhinaukri.in/current-recruitment/",
         "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2025/05/icon_current-recruitment.png",
         "category": "result",
-        "last_date": "01/01/2027",
+        "last_date": "18/12/2026",
         "qualification": [
-            "ITI",
-            "Graduate",
+            "12th Pass",
             "10th Pass",
-            "Diploma",
             "AFCAT / Defense",
-            "12th Pass"
+            "Diploma",
+            "ITI",
+            "Graduate"
         ]
     },
     {
@@ -21,8 +21,8 @@
         "category": "result",
         "last_date": "01 नोव्हेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -32,10 +32,10 @@
         "category": "advertisement",
         "last_date": "01 जानेवारी 2027महत्वाच्या लिं",
         "qualification": [
-            "B.Tech / B.E",
-            "Diploma",
             "ITI",
-            "Graduate"
+            "Graduate",
+            "Diploma",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -45,19 +45,8 @@
         "category": "advertisement",
         "last_date": "01 ऑगस्ट 2025",
         "qualification": [
-            "B.Tech / B.E",
-            "MBBS"
-        ]
-    },
-    {
-        "title": "UGC NET Hall Ticket: राष्ट्रीय चाचणी संस्थेमार्फत राष्ट्रीय पात्रता चाचणी (नेट) परीक्षा- डिसेंबर 2026 प्रवेशपत्र",
-        "source_url": "https://majhinaukri.in/hall-ticket/ugc-net-hall-ticket/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/ugc-net-hall-ticket-majhinaukri.webp",
-        "category": "hall_ticket",
-        "last_date": "21 डिसेंबर 2026",
-        "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "MBBS",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -67,10 +56,10 @@
         "category": "advertisement",
         "last_date": "28 डिसेंबर 2026परीक्षा: नमूद न",
         "qualification": [
-            "B.Tech / B.E",
             "CA / CS",
             "Graduate",
-            "LLB / Law"
+            "LLB / Law",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -80,22 +69,9 @@
         "category": "advertisement",
         "last_date": "19 डिसेंबर 2026  21 डिसेंबर 20",
         "qualification": [
-            "B.Tech / B.E",
+            "10th Pass",
             "Diploma",
-            "10th Pass"
-        ]
-    },
-    {
-        "title": "National Seeds Corporation Bharti 2026: राष्ट्रीय बियाणे महामंडळात 177 जागांसाठी भरती",
-        "source_url": "https://majhinaukri.in/national-seeds-corporation-bharti/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/national-seeds-corporation-bharti-majhinaukri.webp",
-        "category": "advertisement",
-        "last_date": "08 जानेवारी 2027परीक्षा: 21 फे",
-        "qualification": [
-            "B.Tech / B.E",
-            "Diploma",
-            "Graduate",
-            "Post Graduate"
+            "B.Tech / B.E"
         ]
     },
     {
@@ -115,12 +91,12 @@
         "category": "advertisement",
         "last_date": "11 डिसेंबर 2026परीक्षा: डिसेंब",
         "qualification": [
-            "Post Graduate",
-            "B.Tech / B.E",
-            "LLB / Law",
             "CA / CS",
+            "Post Graduate",
+            "LLB / Law",
+            "M.Tech / M.E",
             "Diploma",
-            "M.Tech / M.E"
+            "B.Tech / B.E"
         ]
     },
     {
@@ -130,9 +106,21 @@
         "category": "advertisement",
         "last_date": "11 डिसेंबर 2026 महत्वाच्या लिं",
         "qualification": [
-            "B.Tech / B.E",
             "ITI",
-            "10th Pass"
+            "10th Pass",
+            "B.Tech / B.E"
+        ]
+    },
+    {
+        "title": "UPSC NDA Bharti 2027: राष्ट्रीय संरक्षण व नौदल अकॅडमी परीक्षा (NDA & NA-I) 2027",
+        "source_url": "https://majhinaukri.in/upsc-nda-bharti/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/upsc-nda-bharti-majhinaukri.webp",
+        "category": "advertisement",
+        "last_date": "22 डिसेंबर 2027 (06:00 PM)लेखी",
+        "qualification": [
+            "12th Pass",
+            "AFCAT / Defense",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -142,11 +130,22 @@
         "category": "hall_ticket",
         "last_date": "21 डिसेंबर 2026",
         "qualification": [
+            "AFCAT / Defense",
+            "10th Pass",
             "B.Ed / D.Ed",
             "Graduate",
-            "10th Pass",
-            "B.Tech / B.E",
-            "AFCAT / Defense"
+            "B.Tech / B.E"
+        ]
+    },
+    {
+        "title": "UGC NET Hall Ticket: राष्ट्रीय चाचणी संस्थेमार्फत राष्ट्रीय पात्रता चाचणी (नेट) परीक्षा- डिसेंबर 2026 प्रवेशपत्र",
+        "source_url": "https://majhinaukri.in/hall-ticket/ugc-net-hall-ticket/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/ugc-net-hall-ticket-majhinaukri.webp",
+        "category": "hall_ticket",
+        "last_date": "21 डिसेंबर 2026",
+        "qualification": [
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -156,8 +155,8 @@
         "category": "hall_ticket",
         "last_date": "09 डिसेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -167,9 +166,9 @@
         "category": "hall_ticket",
         "last_date": "31 डिसेंबर 2026",
         "qualification": [
-            "Graduate",
+            "AFCAT / Defense",
             "10th Pass",
-            "AFCAT / Defense"
+            "Graduate"
         ]
     },
     {
@@ -179,8 +178,8 @@
         "category": "result",
         "last_date": "11 जुलै 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -190,13 +189,13 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "B.Ed / D.Ed",
-            "Graduate",
-            "Post Graduate",
+            "12th Pass",
             "10th Pass",
+            "Post Graduate",
+            "B.Ed / D.Ed",
             "CA / CS",
             "AFCAT / Defense",
-            "12th Pass"
+            "Graduate"
         ]
     },
     {
@@ -206,9 +205,9 @@
         "category": "hall_ticket",
         "last_date": "18 मार्च 2026",
         "qualification": [
-            "AFCAT / Defense",
+            "12th Pass",
             "10th Pass",
-            "12th Pass"
+            "AFCAT / Defense"
         ]
     },
     {
@@ -228,8 +227,8 @@
         "category": "result",
         "last_date": "06 सप्टेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -239,8 +238,8 @@
         "category": "result",
         "last_date": "22 ऑक्टोबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -250,8 +249,8 @@
         "category": "result",
         "last_date": "13 सप्टेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -261,8 +260,8 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -272,9 +271,9 @@
         "category": "result",
         "last_date": "12 सप्टेंबर 2026",
         "qualification": [
-            "Nursing",
+            "AFCAT / Defense",
             "10th Pass",
-            "AFCAT / Defense"
+            "Nursing"
         ]
     }
 ]
