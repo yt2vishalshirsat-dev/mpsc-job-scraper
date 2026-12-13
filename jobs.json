@@ -7,11 +7,11 @@
         "last_date": "31/12/2026",
         "qualification": [
             "10th Pass",
-            "12th Pass",
-            "Diploma",
             "ITI",
+            "12th Pass",
             "AFCAT / Defense",
-            "Graduate"
+            "Graduate",
+            "Diploma"
         ]
     },
     {
@@ -21,8 +21,8 @@
         "category": "result",
         "last_date": "22 नोव्हेंबर 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -42,12 +42,12 @@
         "category": "advertisement",
         "last_date": "11 डिसेंबर 2026 20 डिसेंबर 202",
         "qualification": [
+            "Post Graduate",
+            "CA / CS",
             "M.Tech / M.E",
             "LLB / Law",
             "B.Tech / B.E",
-            "Diploma",
-            "Post Graduate",
-            "CA / CS"
+            "Diploma"
         ]
     },
     {
@@ -58,8 +58,8 @@
         "last_date": "20 डिसेंबर 2026",
         "qualification": [
             "B.Tech / B.E",
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -87,41 +87,17 @@
         ]
     },
     {
-        "title": "IOCL Apprentice Bharti 2026: इंडियन ऑइल मध्ये अप्रेंटिस पदाच्या 500 जागांसाठी भरती",
-        "source_url": "https://majhinaukri.in/iocl-apprentice-bharti/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/08/iocl-apprentice-bharti-majhinaukri.webp",
-        "category": "advertisement",
-        "last_date": "05 डिसेंबर 2026 12 डिसेंबर 202",
-        "qualification": [
-            "B.Tech / B.E",
-            "12th Pass",
-            "Graduate",
-            "Diploma"
-        ]
-    },
-    {
         "title": "Punjab And Sind Bank Bharti 2026: पंजाब & सिंध बँकेत 171 जागांसाठी भरती",
         "source_url": "https://majhinaukri.in/punjab-and-sind-bank-bharti/",
         "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/punjab-and-sind-bank-bharti-majhinaukri.webp",
         "category": "advertisement",
         "last_date": "15 डिसेंबर 2026परीक्षा: नमूद न",
         "qualification": [
-            "B.Tech / B.E",
-            "Diploma",
             "Post Graduate",
             "CA / CS",
-            "Graduate"
-        ]
-    },
-    {
-        "title": "SBI SCO Bharti 2026: भारतीय स्टेट बँकेत 77 जागांसाठी भरती",
-        "source_url": "https://majhinaukri.in/sbi-sco-bharti/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/09/sbi-sco-bharti-majhinaukri.webp",
-        "category": "advertisement",
-        "last_date": "31 ऑक्टोबर 2026",
-        "qualification": [
             "B.Tech / B.E",
-            "AFCAT / Defense"
+            "Graduate",
+            "Diploma"
         ]
     },
     {
@@ -132,10 +108,10 @@
         "last_date": "14 डिसेंबर 2026भरती मेळाव्याची",
         "qualification": [
             "10th Pass",
-            "B.Tech / B.E",
+            "ITI",
             "12th Pass",
-            "Diploma",
-            "ITI"
+            "B.Tech / B.E",
+            "Diploma"
         ]
     },
     {
@@ -145,11 +121,11 @@
         "category": "hall_ticket",
         "last_date": "20 डिसेंबर 2026",
         "qualification": [
-            "10th Pass",
+            "AFCAT / Defense",
             "B.Tech / B.E",
             "B.Ed / D.Ed",
-            "AFCAT / Defense",
-            "Graduate"
+            "Graduate",
+            "10th Pass"
         ]
     },
     {
@@ -159,8 +135,8 @@
         "category": "hall_ticket",
         "last_date": "21 डिसेंबर 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -170,8 +146,8 @@
         "category": "hall_ticket",
         "last_date": "09 डिसेंबर 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -181,13 +157,13 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass",
-            "12th Pass",
-            "B.Ed / D.Ed",
             "Post Graduate",
+            "12th Pass",
             "CA / CS",
-            "Graduate"
+            "AFCAT / Defense",
+            "B.Ed / D.Ed",
+            "Graduate",
+            "10th Pass"
         ]
     },
     {
@@ -197,9 +173,9 @@
         "category": "hall_ticket",
         "last_date": "18 मार्च 2026",
         "qualification": [
-            "AFCAT / Defense",
             "12th Pass",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -219,8 +195,8 @@
         "category": "result",
         "last_date": "11 जुलै 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -230,8 +206,8 @@
         "category": "result",
         "last_date": "06 सप्टेंबर 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -241,8 +217,8 @@
         "category": "result",
         "last_date": "22 ऑक्टोबर 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -252,8 +228,8 @@
         "category": "result",
         "last_date": "13 सप्टेंबर 2026",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -263,8 +239,8 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
+            "10th Pass",
+            "AFCAT / Defense"
         ]
     }
 ]
