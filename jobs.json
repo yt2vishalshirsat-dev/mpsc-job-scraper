@@ -4,14 +4,26 @@
         "source_url": "https://majhinaukri.in/current-recruitment/",
         "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2025/05/icon_current-recruitment.png",
         "category": "result",
-        "last_date": "31/12/2026",
+        "last_date": "27/12/2026",
         "qualification": [
+            "Graduate",
             "Diploma",
-            "AFCAT / Defense",
-            "10th Pass",
             "ITI",
+            "AFCAT / Defense",
             "12th Pass",
-            "Graduate"
+            "10th Pass"
+        ]
+    },
+    {
+        "title": "ICG Assistant Commandant Bharti 2026: भारतीय तटरक्षक दलात 170 जागांसाठी भरती",
+        "source_url": "https://majhinaukri.in/icg-assistant-commandant-bharti/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/icg-assistant-commandant-bharti-majhinaukri.webp",
+        "category": "advertisement",
+        "last_date": "27 डिसेंबर 2026 (11:30 PM)परीक",
+        "qualification": [
+            "12th Pass",
+            "Graduate",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -42,48 +54,12 @@
         "category": "advertisement",
         "last_date": "11 डिसेंबर 2026 20 डिसेंबर 202",
         "qualification": [
-            "Diploma",
-            "Post Graduate",
-            "CA / CS",
             "M.Tech / M.E",
-            "B.Tech / B.E",
-            "LLB / Law"
-        ]
-    },
-    {
-        "title": "UPSC EPFO Hall Ticket: UPSC मार्फत कर्मचारी भविष्य निर्वाह निधी संघटना-APFC भरती परीक्षा प्रवेशपत्र",
-        "source_url": "https://majhinaukri.in/hall-ticket/upsc-hall-ticket/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/04/upsc-hall-ticket-majhinaukri.webp",
-        "category": "hall_ticket",
-        "last_date": "20 डिसेंबर 2026",
-        "qualification": [
-            "B.Tech / B.E",
-            "AFCAT / Defense",
-            "10th Pass"
-        ]
-    },
-    {
-        "title": "ARDE Pune Bharti 2026: आर्ममेंट रिसर्च & डेव्हलपमेंट एस्टॅब्लिशमेंट, पुणे येथे अप्रेंटिस पदांच्या 105 जागांसाठी भरती",
-        "source_url": "https://majhinaukri.in/arde-pune-bharti/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/arde-pune-bharti-majhinaukri.webp",
-        "category": "advertisement",
-        "last_date": "01 जानेवारी 2027महत्वाच्या लिं",
-        "qualification": [
             "Diploma",
             "B.Tech / B.E",
-            "Graduate",
-            "ITI"
-        ]
-    },
-    {
-        "title": "ESIC IMO Bharti 2026: कर्मचारी राज्य विमा महामंडळात IMO पदाच्या 871 जागांसाठी भरती",
-        "source_url": "https://majhinaukri.in/esic-imo-bharti/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/esic-imo-bharti-majhinaukri.webp",
-        "category": "advertisement",
-        "last_date": "01 ऑगस्ट 2025",
-        "qualification": [
-            "B.Tech / B.E",
-            "MBBS"
+            "CA / CS",
+            "LLB / Law",
+            "Post Graduate"
         ]
     },
     {
@@ -93,11 +69,11 @@
         "category": "advertisement",
         "last_date": "15 डिसेंबर 2026परीक्षा: नमूद न",
         "qualification": [
-            "Diploma",
-            "Post Graduate",
-            "CA / CS",
+            "Graduate",
             "B.Tech / B.E",
-            "Graduate"
+            "Diploma",
+            "CA / CS",
+            "Post Graduate"
         ]
     },
     {
@@ -107,11 +83,11 @@
         "category": "advertisement",
         "last_date": "14 डिसेंबर 2026भरती मेळाव्याची",
         "qualification": [
-            "Diploma",
             "B.Tech / B.E",
-            "10th Pass",
+            "Diploma",
             "ITI",
-            "12th Pass"
+            "12th Pass",
+            "10th Pass"
         ]
     },
     {
@@ -121,11 +97,23 @@
         "category": "hall_ticket",
         "last_date": "20 डिसेंबर 2026",
         "qualification": [
+            "Graduate",
             "B.Tech / B.E",
+            "B.Ed / D.Ed",
+            "AFCAT / Defense",
+            "10th Pass"
+        ]
+    },
+    {
+        "title": "UPSC EPFO Hall Ticket: UPSC मार्फत कर्मचारी भविष्य निर्वाह निधी संघटना-APFC भरती परीक्षा प्रवेशपत्र",
+        "source_url": "https://majhinaukri.in/hall-ticket/upsc-hall-ticket/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/04/upsc-hall-ticket-majhinaukri.webp",
+        "category": "hall_ticket",
+        "last_date": "20 डिसेंबर 2026",
+        "qualification": [
             "AFCAT / Defense",
             "10th Pass",
-            "B.Ed / D.Ed",
-            "Graduate"
+            "B.Tech / B.E"
         ]
     },
     {
@@ -157,13 +145,13 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "Post Graduate",
+            "Graduate",
+            "B.Ed / D.Ed",
             "CA / CS",
             "AFCAT / Defense",
-            "10th Pass",
-            "B.Ed / D.Ed",
+            "Post Graduate",
             "12th Pass",
-            "Graduate"
+            "10th Pass"
         ]
     },
     {
