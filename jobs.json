@@ -7,11 +7,11 @@
         "last_date": "31/12/2026",
         "qualification": [
             "10th Pass",
-            "AFCAT / Defense",
-            "ITI",
             "Graduate",
-            "Diploma",
-            "12th Pass"
+            "AFCAT / Defense",
+            "12th Pass",
+            "ITI",
+            "Diploma"
         ]
     },
     {
@@ -42,9 +42,9 @@
         "category": "advertisement",
         "last_date": "27 डिसेंबर 2026 (11:30 PM)परीक",
         "qualification": [
+            "B.Tech / B.E",
             "12th Pass",
-            "Graduate",
-            "B.Tech / B.E"
+            "Graduate"
         ]
     },
     {
@@ -75,11 +75,28 @@
         "category": "advertisement",
         "last_date": "15 डिसेंबर 2026परीक्षा: नमूद न",
         "qualification": [
-            "Diploma",
-            "CA / CS",
             "Graduate",
+            "CA / CS",
             "Post Graduate",
-            "B.Tech / B.E"
+            "B.Tech / B.E",
+            "Diploma"
+        ]
+    },
+    {
+        "title": "Vasai Virar Mahanagarpalika Bharti 2026: वसई विरार शहर महानगरपालिकेत 156 जागांसाठी भरती",
+        "source_url": "https://majhinaukri.in/vasai-virar-mahanagarpalika-bharti/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/11/vasai-virar-mahanagarpalika-bharti-majhinaukri.webp",
+        "category": "advertisement",
+        "last_date": "17 डिसेंबर 2026 (11:55 PM)परीक",
+        "qualification": [
+            "10th Pass",
+            "Graduate",
+            "B.Tech / B.E",
+            "Post Graduate",
+            "LLB / Law",
+            "12th Pass",
+            "ITI",
+            "Diploma"
         ]
     },
     {
@@ -102,8 +119,8 @@
         "qualification": [
             "10th Pass",
             "B.Ed / D.Ed",
-            "AFCAT / Defense",
             "Graduate",
+            "AFCAT / Defense",
             "B.Tech / B.E"
         ]
     },
@@ -161,11 +178,11 @@
         "qualification": [
             "10th Pass",
             "B.Ed / D.Ed",
-            "AFCAT / Defense",
             "Graduate",
             "CA / CS",
-            "12th Pass",
-            "Post Graduate"
+            "Post Graduate",
+            "AFCAT / Defense",
+            "12th Pass"
         ]
     },
     {
@@ -175,9 +192,9 @@
         "category": "hall_ticket",
         "last_date": "18 मार्च 2026",
         "qualification": [
-            "12th Pass",
             "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "12th Pass"
         ]
     },
     {
