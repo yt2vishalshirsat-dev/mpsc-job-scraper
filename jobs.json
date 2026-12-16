@@ -8,10 +8,10 @@
         "qualification": [
             "10th Pass",
             "Graduate",
-            "AFCAT / Defense",
             "12th Pass",
             "ITI",
-            "Diploma"
+            "Diploma",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -42,9 +42,9 @@
         "category": "advertisement",
         "last_date": "27 डिसेंबर 2026 (11:30 PM)परीक",
         "qualification": [
-            "B.Tech / B.E",
+            "Graduate",
             "12th Pass",
-            "Graduate"
+            "B.Tech / B.E"
         ]
     },
     {
@@ -76,10 +76,10 @@
         "last_date": "15 डिसेंबर 2026परीक्षा: नमूद न",
         "qualification": [
             "Graduate",
-            "CA / CS",
             "Post Graduate",
-            "B.Tech / B.E",
-            "Diploma"
+            "CA / CS",
+            "Diploma",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -90,13 +90,13 @@
         "last_date": "17 डिसेंबर 2026 (11:55 PM)परीक",
         "qualification": [
             "10th Pass",
-            "Graduate",
-            "B.Tech / B.E",
-            "Post Graduate",
             "LLB / Law",
+            "Graduate",
+            "Post Graduate",
             "12th Pass",
             "ITI",
-            "Diploma"
+            "Diploma",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -118,10 +118,10 @@
         "last_date": "20 डिसेंबर 2026",
         "qualification": [
             "10th Pass",
-            "B.Ed / D.Ed",
             "Graduate",
-            "AFCAT / Defense",
-            "B.Tech / B.E"
+            "B.Ed / D.Ed",
+            "B.Tech / B.E",
+            "AFCAT / Defense"
         ]
     },
     {
@@ -177,12 +177,12 @@
         "last_date": "तपशील पहा",
         "qualification": [
             "10th Pass",
-            "B.Ed / D.Ed",
             "Graduate",
-            "CA / CS",
             "Post Graduate",
-            "AFCAT / Defense",
-            "12th Pass"
+            "B.Ed / D.Ed",
+            "CA / CS",
+            "12th Pass",
+            "AFCAT / Defense"
         ]
     },
     {
