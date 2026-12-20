@@ -6,12 +6,34 @@
         "category": "result",
         "last_date": "03/01/2027",
         "qualification": [
-            "Diploma",
-            "12th Pass",
             "ITI",
+            "Graduate",
             "10th Pass",
+            "12th Pass",
+            "Diploma",
+            "AFCAT / Defense"
+        ]
+    },
+    {
+        "title": "IBPS Clerk Hall Ticket: IBPS मार्फत ‘लिपिक’ भरती मुख्य परीक्षा प्रवेशपत्र (CRP CSA-XVI)",
+        "source_url": "https://majhinaukri.in/hall-ticket/ibps-hall-ticket/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/08/ibps-hall-ticket-majhinaukri.webp",
+        "category": "hall_ticket",
+        "last_date": "11 ऑक्टोबर 2026",
+        "qualification": [
             "AFCAT / Defense",
-            "Graduate"
+            "10th Pass"
+        ]
+    },
+    {
+        "title": "IBPS SO Result: IBPS मार्फत स्पेशलिस्ट ऑफिसर भरती – पूर्व परीक्षा निकाल (CRP SPL-XVI)",
+        "source_url": "https://majhinaukri.in/result/ibps-result/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/09/ibps-result-majhinaukri.webp",
+        "category": "result",
+        "last_date": "11 ऑक्टोबर 2026",
+        "qualification": [
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -42,18 +64,8 @@
         "category": "advertisement",
         "last_date": "21 जानेवारी 2027 (06:00 PM)महत",
         "qualification": [
+            "ITI",
             "10th Pass",
-            "B.Tech / B.E",
-            "ITI"
-        ]
-    },
-    {
-        "title": "Nashik Kotwal Bharti 2026: नाशिक ‘कोतवाल’ भरती 2026",
-        "source_url": "https://majhinaukri.in/nashik-kotwal-bharti/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/10/nashik-kotwal-bharti-majhinaukri.webp",
-        "category": "advertisement",
-        "last_date": "17 ऑक्टोबर 2026  31 डिसेंबर 20",
-        "qualification": [
             "B.Tech / B.E"
         ]
     },
@@ -68,27 +80,39 @@
         ]
     },
     {
+        "title": "Nashik Kotwal Bharti 2026: नाशिक ‘कोतवाल’ भरती 2026",
+        "source_url": "https://majhinaukri.in/nashik-kotwal-bharti/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/10/nashik-kotwal-bharti-majhinaukri.webp",
+        "category": "advertisement",
+        "last_date": "17 ऑक्टोबर 2026  31 डिसेंबर 20",
+        "qualification": [
+            "B.Tech / B.E"
+        ]
+    },
+    {
+        "title": "Exim Bank Bharti 2026: भारतीय निर्यात-आयात बँकेत 120 जागांसाठी भरती",
+        "source_url": "https://majhinaukri.in/exim-bank-bharti/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/11/exim-bank-bharti-majhinaukri.webp",
+        "category": "advertisement",
+        "last_date": "11 डिसेंबर 2026 20 डिसेंबर 202",
+        "qualification": [
+            "M.Tech / M.E",
+            "B.Tech / B.E",
+            "Post Graduate",
+            "LLB / Law",
+            "CA / CS",
+            "Diploma"
+        ]
+    },
+    {
         "title": "UPSC NDA Bharti 2027: राष्ट्रीय संरक्षण व नौदल अकॅडमी परीक्षा (NDA & NA-I)...",
         "source_url": "https://majhinaukri.in/upsc-nda-bharti/",
         "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/upsc-nda-bharti-majhinaukri.webp",
         "category": "advertisement",
         "last_date": "22 डिसेंबर 2027 (06:00 PM)लेखी",
         "qualification": [
-            "AFCAT / Defense",
             "12th Pass",
-            "B.Tech / B.E"
-        ]
-    },
-    {
-        "title": "UPSC CDS Bharti 2027: UPSC मार्फत संयुक्त संरक्षण सेवा परीक्षा (CDS-I) 2027",
-        "source_url": "https://majhinaukri.in/upsc-cds-bharti/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/upsc-cds-bharti-majhinaukri.webp",
-        "category": "advertisement",
-        "last_date": "22 डिसेंबर 2026 (06:00 PM)लेखी",
-        "qualification": [
             "AFCAT / Defense",
-            "10th Pass",
-            "Graduate",
             "B.Tech / B.E"
         ]
     },
@@ -100,10 +124,10 @@
         "last_date": "20 डिसेंबर 2026",
         "qualification": [
             "B.Tech / B.E",
+            "Graduate",
             "10th Pass",
             "AFCAT / Defense",
-            "B.Ed / D.Ed",
-            "Graduate"
+            "B.Ed / D.Ed"
         ]
     },
     {
@@ -130,33 +154,11 @@
         ]
     },
     {
-        "title": "Bombay High Court Hall Ticket: मुंबई उच्च न्यायालय-लघुलेखक (स्टेनोग्राफर) भरती परीक्षा प्रवेशपत्र",
-        "source_url": "https://majhinaukri.in/hall-ticket/bombay-high-court-hall-ticket/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/bombay-high-court-hall-ticket-majhinaukri.webp",
-        "category": "hall_ticket",
-        "last_date": "09 डिसेंबर 2026",
-        "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
-        ]
-    },
-    {
         "title": "Indian Air Force Agniveervayu Result: भारतीय हवाई दल अग्निवीरवायु इनटेक 02/2027 Phase I निकाल",
         "source_url": "https://majhinaukri.in/result/indian-air-force-result/",
         "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/09/indian-air-force-result-majhinaukri.webp",
         "category": "result",
         "last_date": "23 सप्टेंबर 2026",
-        "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
-        ]
-    },
-    {
-        "title": "IBPS PO Result: IBPS मार्फत ‘PO/MT’ भरती (CRP PO/MT-XVI) पूर्व परीक्षा निकाल",
-        "source_url": "https://majhinaukri.in/result/ibps-result/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/09/ibps-result-majhinaukri.webp",
-        "category": "result",
-        "last_date": "22 नोव्हेंबर 2026",
         "qualification": [
             "AFCAT / Defense",
             "10th Pass"
@@ -169,13 +171,13 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "CA / CS",
-            "12th Pass",
-            "10th Pass",
-            "AFCAT / Defense",
-            "B.Ed / D.Ed",
             "Graduate",
-            "Post Graduate"
+            "Post Graduate",
+            "10th Pass",
+            "12th Pass",
+            "CA / CS",
+            "AFCAT / Defense",
+            "B.Ed / D.Ed"
         ]
     },
     {
@@ -185,9 +187,9 @@
         "category": "hall_ticket",
         "last_date": "18 मार्च 2026",
         "qualification": [
+            "12th Pass",
             "AFCAT / Defense",
-            "10th Pass",
-            "12th Pass"
+            "10th Pass"
         ]
     },
     {
