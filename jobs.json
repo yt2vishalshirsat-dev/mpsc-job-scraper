@@ -4,14 +4,25 @@
         "source_url": "https://majhinaukri.in/current-recruitment/",
         "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2025/05/icon_current-recruitment.png",
         "category": "result",
-        "last_date": "03/01/2027",
+        "last_date": "04/01/2027",
         "qualification": [
-            "10th Pass",
-            "Graduate",
-            "AFCAT / Defense",
             "12th Pass",
             "Diploma",
-            "ITI"
+            "AFCAT / Defense",
+            "ITI",
+            "Graduate",
+            "10th Pass"
+        ]
+    },
+    {
+        "title": "Jalgaon Police Patil Bharti 2026: जळगाव ‘पोलीस पाटील’ भरती 2026",
+        "source_url": "https://majhinaukri.in/jalgaon-police-patil-bharti/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/jalgaon-police-patil-bharti-majhinaukri.webp",
+        "category": "advertisement",
+        "last_date": "04 जानेवारी 2027 (05:00 PM) पर",
+        "qualification": [
+            "B.Tech / B.E",
+            "10th Pass"
         ]
     },
     {
@@ -21,8 +32,8 @@
         "category": "hall_ticket",
         "last_date": "11 ऑक्टोबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -32,8 +43,8 @@
         "category": "result",
         "last_date": "11 ऑक्टोबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -53,8 +64,8 @@
         "category": "advertisement",
         "last_date": "18 डिसेंबर 2026 24 डिसेंबर 202",
         "qualification": [
-            "10th Pass",
-            "B.Tech / B.E"
+            "B.Tech / B.E",
+            "10th Pass"
         ]
     },
     {
@@ -64,9 +75,9 @@
         "category": "advertisement",
         "last_date": "21 जानेवारी 2027 (06:00 PM)महत",
         "qualification": [
-            "10th Pass",
+            "B.Tech / B.E",
             "ITI",
-            "B.Tech / B.E"
+            "10th Pass"
         ]
     },
     {
@@ -77,31 +88,6 @@
         "last_date": "21 ऑक्टोबर 2026  31 डिसेंबर 20",
         "qualification": [
             "B.Tech / B.E"
-        ]
-    },
-    {
-        "title": "Nashik Kotwal Bharti 2026: नाशिक ‘कोतवाल’ भरती 2026",
-        "source_url": "https://majhinaukri.in/nashik-kotwal-bharti/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/10/nashik-kotwal-bharti-majhinaukri.webp",
-        "category": "advertisement",
-        "last_date": "17 ऑक्टोबर 2026  31 डिसेंबर 20",
-        "qualification": [
-            "B.Tech / B.E"
-        ]
-    },
-    {
-        "title": "Exim Bank Bharti 2026: भारतीय निर्यात-आयात बँकेत 120 जागांसाठी भरती",
-        "source_url": "https://majhinaukri.in/exim-bank-bharti/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/11/exim-bank-bharti-majhinaukri.webp",
-        "category": "advertisement",
-        "last_date": "11 डिसेंबर 2026 20 डिसेंबर 202",
-        "qualification": [
-            "CA / CS",
-            "B.Tech / B.E",
-            "Post Graduate",
-            "LLB / Law",
-            "M.Tech / M.E",
-            "Diploma"
         ]
     },
     {
@@ -117,17 +103,30 @@
         ]
     },
     {
+        "title": "UPSC CDS Bharti 2027: UPSC मार्फत संयुक्त संरक्षण सेवा परीक्षा (CDS-I) 2027",
+        "source_url": "https://majhinaukri.in/upsc-cds-bharti/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/upsc-cds-bharti-majhinaukri.webp",
+        "category": "advertisement",
+        "last_date": "22 डिसेंबर 2026 (06:00 PM)लेखी",
+        "qualification": [
+            "Graduate",
+            "AFCAT / Defense",
+            "10th Pass",
+            "B.Tech / B.E"
+        ]
+    },
+    {
         "title": "View All Hall Tickets »",
         "source_url": "https://majhinaukri.in/hall-ticket/",
         "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2016/09/Hall-Ticket.png",
         "category": "hall_ticket",
         "last_date": "20 डिसेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "Graduate",
-            "B.Tech / B.E",
             "B.Ed / D.Ed",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "B.Tech / B.E",
+            "Graduate",
+            "10th Pass"
         ]
     },
     {
@@ -137,9 +136,9 @@
         "category": "hall_ticket",
         "last_date": "20 डिसेंबर 2026",
         "qualification": [
-            "10th Pass",
+            "B.Tech / B.E",
             "AFCAT / Defense",
-            "B.Tech / B.E"
+            "10th Pass"
         ]
     },
     {
@@ -149,8 +148,8 @@
         "category": "hall_ticket",
         "last_date": "21 डिसेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -160,8 +159,8 @@
         "category": "result",
         "last_date": "23 सप्टेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -171,13 +170,13 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "10th Pass",
+            "12th Pass",
+            "B.Ed / D.Ed",
+            "AFCAT / Defense",
+            "Post Graduate",
             "CA / CS",
             "Graduate",
-            "B.Ed / D.Ed",
-            "Post Graduate",
-            "AFCAT / Defense",
-            "12th Pass"
+            "10th Pass"
         ]
     },
     {
@@ -187,9 +186,9 @@
         "category": "hall_ticket",
         "last_date": "18 मार्च 2026",
         "qualification": [
-            "10th Pass",
+            "12th Pass",
             "AFCAT / Defense",
-            "12th Pass"
+            "10th Pass"
         ]
     },
     {
@@ -209,8 +208,8 @@
         "category": "result",
         "last_date": "11 जुलै 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -220,8 +219,8 @@
         "category": "result",
         "last_date": "06 सप्टेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -231,8 +230,8 @@
         "category": "result",
         "last_date": "22 ऑक्टोबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -242,8 +241,8 @@
         "category": "result",
         "last_date": "13 सप्टेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -253,8 +252,8 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     }
 ]
