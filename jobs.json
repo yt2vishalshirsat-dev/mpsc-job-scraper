@@ -6,12 +6,12 @@
         "category": "result",
         "last_date": "03/01/2027",
         "qualification": [
-            "10th Pass",
-            "Graduate",
-            "ITI",
-            "Diploma",
             "AFCAT / Defense",
-            "12th Pass"
+            "Graduate",
+            "10th Pass",
+            "12th Pass",
+            "Diploma",
+            "ITI"
         ]
     },
     {
@@ -33,13 +33,13 @@
         "category": "advertisement",
         "last_date": "04 फेब्रुवारी 2027परीक्षा: नंत",
         "qualification": [
-            "10th Pass",
+            "AFCAT / Defense",
             "Graduate",
             "LLB / Law",
-            "Diploma",
-            "AFCAT / Defense",
             "Post Graduate",
-            "B.Tech / B.E"
+            "10th Pass",
+            "B.Tech / B.E",
+            "Diploma"
         ]
     },
     {
@@ -51,10 +51,10 @@
         "qualification": [
             "Graduate",
             "LLB / Law",
-            "Diploma",
-            "CA / CS",
             "Post Graduate",
-            "B.Tech / B.E"
+            "B.Tech / B.E",
+            "CA / CS",
+            "Diploma"
         ]
     },
     {
@@ -65,8 +65,8 @@
         "last_date": "23 जानेवारी 2027 (05:00 PM)परी",
         "qualification": [
             "10th Pass",
-            "ITI",
-            "B.Tech / B.E"
+            "B.Tech / B.E",
+            "ITI"
         ]
     },
     {
@@ -81,6 +81,17 @@
         ]
     },
     {
+        "title": "Bank of Maharashtra Bharti 2026: बँक ऑफ महाराष्ट्र मध्ये 500 जागांसाठी भरती",
+        "source_url": "https://majhinaukri.in/bank-of-maharashtra-bharti/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/12/bank-of-maharashtra-bharti-majhinaukri.webp",
+        "category": "advertisement",
+        "last_date": "31 डिसेंबर 2026परीक्षा: नंतर क",
+        "qualification": [
+            "B.Tech / B.E",
+            "CA / CS"
+        ]
+    },
+    {
         "title": "Bank of Baroda Bharti 2026: बँक ऑफ बडोदा मध्ये 243 जागांसाठी भरती",
         "source_url": "https://majhinaukri.in/bank-of-baroda-bharti/",
         "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/08/bank-of-baroda-bharti-majhinaukri.webp",
@@ -88,9 +99,9 @@
         "last_date": "28 डिसेंबर 2026परीक्षा: नमूद न",
         "qualification": [
             "Graduate",
-            "CA / CS",
             "LLB / Law",
-            "B.Tech / B.E"
+            "B.Tech / B.E",
+            "CA / CS"
         ]
     },
     {
@@ -101,10 +112,10 @@
         "last_date": "28 डिसेंबर 2026परीक्षा: 27 जान",
         "qualification": [
             "Graduate",
-            "Diploma",
-            "B.Tech / B.E",
             "Post Graduate",
-            "CA / CS"
+            "B.Tech / B.E",
+            "CA / CS",
+            "Diploma"
         ]
     },
     {
@@ -114,10 +125,10 @@
         "category": "hall_ticket",
         "last_date": "26 डिसेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "Graduate",
-            "AFCAT / Defense",
             "B.Ed / D.Ed",
+            "AFCAT / Defense",
+            "Graduate",
+            "10th Pass",
             "B.Tech / B.E"
         ]
     },
@@ -128,8 +139,8 @@
         "category": "hall_ticket",
         "last_date": "26 डिसेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -139,8 +150,8 @@
         "category": "hall_ticket",
         "last_date": "11 ऑक्टोबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -150,8 +161,8 @@
         "category": "hall_ticket",
         "last_date": "20 डिसेंबर 2026",
         "qualification": [
-            "10th Pass",
             "AFCAT / Defense",
+            "10th Pass",
             "B.Tech / B.E"
         ]
     },
@@ -162,8 +173,8 @@
         "category": "result",
         "last_date": "11 ऑक्टोबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -173,8 +184,8 @@
         "category": "result",
         "last_date": "23 सप्टेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -184,13 +195,13 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "10th Pass",
-            "Graduate",
             "B.Ed / D.Ed",
             "AFCAT / Defense",
+            "Graduate",
             "Post Graduate",
-            "12th Pass",
-            "CA / CS"
+            "10th Pass",
+            "CA / CS",
+            "12th Pass"
         ]
     },
     {
@@ -200,9 +211,9 @@
         "category": "hall_ticket",
         "last_date": "18 मार्च 2026",
         "qualification": [
-            "10th Pass",
+            "12th Pass",
             "AFCAT / Defense",
-            "12th Pass"
+            "10th Pass"
         ]
     },
     {
@@ -222,8 +233,8 @@
         "category": "result",
         "last_date": "11 जुलै 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -233,8 +244,8 @@
         "category": "result",
         "last_date": "06 सप्टेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -244,8 +255,8 @@
         "category": "result",
         "last_date": "22 ऑक्टोबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -255,8 +266,8 @@
         "category": "result",
         "last_date": "13 सप्टेंबर 2026",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -266,8 +277,8 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "10th Pass",
-            "AFCAT / Defense"
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     }
 ]
