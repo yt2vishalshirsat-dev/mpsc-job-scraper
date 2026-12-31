@@ -1,17 +1,28 @@
 [
     {
-        "title": "वर्तमान भरती 2026",
+        "title": "वर्तमान भरती 2027",
         "source_url": "https://majhinaukri.in/current-recruitment/",
         "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2025/05/icon_current-recruitment.png",
         "category": "result",
         "last_date": "03/02/2027",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass",
-            "Graduate",
             "ITI",
+            "Graduate",
+            "AFCAT / Defense",
+            "Diploma",
             "12th Pass",
-            "Diploma"
+            "10th Pass"
+        ]
+    },
+    {
+        "title": "Bank of Baroda LBO Result: बँक ऑफ बडोदा-LBO भरती परीक्षा निकाल",
+        "source_url": "https://majhinaukri.in/result/bank-of-baroda-result/",
+        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/03/bank-of-baroda-result-majhinaukri.webp",
+        "category": "result",
+        "last_date": "03 ऑक्टोबर 2026",
+        "qualification": [
+            "AFCAT / Defense",
+            "10th Pass"
         ]
     },
     {
@@ -31,15 +42,15 @@
         "category": "advertisement",
         "last_date": "12 जानेवारी 2027पूर्व परीक्षा:",
         "qualification": [
+            "Graduate",
+            "Post Graduate",
+            "M.Tech / M.E",
+            "CA / CS",
+            "LLB / Law",
+            "Diploma",
             "BAMS",
             "B.Tech / B.E",
-            "Graduate",
-            "CA / CS",
-            "M.Tech / M.E",
-            "LLB / Law",
-            "MBBS",
-            "Post Graduate",
-            "Diploma"
+            "MBBS"
         ]
     },
     {
@@ -60,11 +71,11 @@
         "category": "advertisement",
         "last_date": "14 डिसेंबर 2026 18 जानेवारी 20",
         "qualification": [
-            "10th Pass",
-            "B.Tech / B.E",
             "ITI",
+            "Diploma",
             "12th Pass",
-            "Diploma"
+            "10th Pass",
+            "B.Tech / B.E"
         ]
     },
     {
@@ -74,10 +85,10 @@
         "category": "advertisement",
         "last_date": "12 जानेवारी 2027 (06:00 PM)महत",
         "qualification": [
-            "B.Tech / B.E",
-            "Post Graduate",
             "Diploma",
-            "Graduate"
+            "B.Tech / B.E",
+            "Graduate",
+            "Post Graduate"
         ]
     },
     {
@@ -88,9 +99,9 @@
         "last_date": "24 नोव्हेंबर 2026  07 डिसेंबर ",
         "qualification": [
             "B.Tech / B.E",
-            "LLB / Law",
             "Graduate",
-            "CA / CS"
+            "CA / CS",
+            "LLB / Law"
         ]
     },
     {
@@ -121,10 +132,10 @@
         "category": "hall_ticket",
         "last_date": "11 जानेवारी 2027",
         "qualification": [
+            "Graduate",
             "AFCAT / Defense",
             "10th Pass",
             "B.Tech / B.E",
-            "Graduate",
             "B.Ed / D.Ed"
         ]
     },
@@ -179,12 +190,12 @@
         "category": "result",
         "last_date": "तपशील पहा",
         "qualification": [
-            "AFCAT / Defense",
-            "10th Pass",
             "Graduate",
-            "12th Pass",
-            "CA / CS",
             "Post Graduate",
+            "AFCAT / Defense",
+            "CA / CS",
+            "12th Pass",
+            "10th Pass",
             "B.Ed / D.Ed"
         ]
     },
@@ -249,17 +260,6 @@
         "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/05/upsc-result-majhinaukri.webp",
         "category": "result",
         "last_date": "13 सप्टेंबर 2026",
-        "qualification": [
-            "AFCAT / Defense",
-            "10th Pass"
-        ]
-    },
-    {
-        "title": "Post Office GDS Result: भारतीय डाक विभाग-GDS मेगाभरती निकाल (यादी I)",
-        "source_url": "https://majhinaukri.in/result/post-office-gds-result/",
-        "thumbnail_url": "https://majhinaukri.in/wp-content/uploads/2026/04/post-office-gds-result-majhinaukri.webp",
-        "category": "result",
-        "last_date": "तपशील पहा",
         "qualification": [
             "AFCAT / Defense",
             "10th Pass"
